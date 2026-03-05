@@ -1,0 +1,10 @@
+version: '3.3'
+services:
+  sing_box_china_ip:
+    image: "sing-box:1.12.5"
+    ports:
+      - "8181:8181"
+    restart: "unless-stopped"
+    tmpfs:
+      - "/tmp"
+      - "/run"
